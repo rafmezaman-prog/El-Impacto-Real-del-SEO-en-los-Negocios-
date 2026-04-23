@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El impacto real del Seo en los negocios</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4834d4;
+            --secondary: #eb4d4b;
+            --peru: #d63031;
+            --selcom: #2196f3;
+            --accent: #f9ca24;
+            --dark: #130f40;
+            --bg: #f0f2f5;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg);
+            margin: 0;
+            padding: 0;
+            color: var(--dark);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--dark) 0%, #30336b 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 8px solid var(--accent);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+            font-weight: 900;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: -40px auto 100px;
+            padding: 0 20px;
+        }
+
+        .accordion-item {
+            background: white;
+            margin-bottom: 25px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .accordion-header {
+            width: 100%;
+            padding: 30px;
+            border: none;
+            background: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            text-align: left;
+        }
+
+        .accordion-header h2 {
+            margin: 0;
+            font-size: 1.6rem;
+            color: var(--dark);
+            font-weight: 700;
+        }
+
+        .btn-fundamentos { border-left: 12px solid var(--primary); }
+        .btn-impacto { border-left: 12px solid var(--secondary); }
+        .btn-peru { border-left: 12px solid var(--peru); }
+        .btn-selcom { border-left: 12px solid var(--selcom); }
+
+        .icon {
+            font-size: 1.5rem;
+            background: #f1f2f6;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            transition: 0.4s;
+        }
+
+        .active .icon {
+            transform: rotate(180deg);
+            background: var(--dark);
+            color: white;
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-in-out;
+            background: #fafafa;
+        }
+
+        .inner-content {
+            padding: 30px;
+            border-top: 1px solid #eee;
+        }
+
+        .article-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #eee;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+        }
+
+        .resumen {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #444;
+            margin-bottom: 25px;
+            text-align: justify;
+        }
+
+        .cita-box {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            border-left: 4px solid #ccc;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        .link-btn {
+            display: inline-block;
+            background: var(--dark);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .link-btn:hover {
+            opacity: 0.9;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 0.8rem;
+            margin-bottom: 15px;
+            color: white;
+            text-transform: uppercase;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: var(--dark);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>El impacto real del Seo en los negocios</h1>
+</header>
+
+<div class="container">
+
+    <div class="accordion-item">
+        <button class="accordion-header btn-fundamentos">
+            <h2>1. ¿Qué es el SEO? Fundamentos</h2>
+            <div class="icon">▼</div>
+        </button>
+        <div class="accordion-content">
+            <div class="inner-content">
+                <div class="article-card">
+                    <span class="badge" style="background: var(--primary);">Visión Conceptual</span>
+                    <p class="resumen">
+                        Este estudio conceptual profundiza en el SEO como la piedra angular del marketing digital moderno. La investigación explica que, más allá de ser una simple configuración técnica, es un proceso estratégico que busca alinear el contenido de una web con los algoritmos de Google. El texto detalla cómo la optimización on-page (palabras clave y calidad de contenido) junto con la optimización off-page (backlinks de autoridad) permite a las empresas escalar posiciones en las SERP. El hallazgo principal subraya que una visibilidad orgánica sólida no solo atrae tráfico masivo, sino que genera una confianza de marca superior a la publicidad pagada.
+                    </p>
+                    <div class="cita-box">
+                        <strong>Cita APA:</strong> Kale, R. (2025). El papel del SEO en el marketing digital: una visión general conceptual. Revista internacional de investigación multidisciplinaria.
+                    </div>
+                    <a href="https://doi.org/10.36948/ijfmr.2025.v07i02.40326" class="link-btn" target="_blank">ACCEDER A LA FUENTE ORIGINAL →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <button class="accordion-header btn-impacto">
+            <h2>2. Impacto Real del SEO en los Negocios</h2>
+            <div class="icon">▼</div>
+        </button>
+        <div class="accordion-content">
+            <div class="inner-content">
+                <div class="article-card">
+                    <span class="badge" style="background: var(--secondary);">Rendimiento Empresarial</span>
+                    <p class="resumen">
+                        A través de un análisis empírico realizado en la Universidad Internacional Burch (IBU), los investigadores midieron el ROI del SEO. El estudio demuestra que tras implementar una estrategia estructurada, las visitas únicas y el tiempo de permanencia de los usuarios se dispararon significativamente. Lo más relevante para los negocios es que esta visibilidad se tradujo en una conversión real: un incremento directo en la matrícula de nuevos estudiantes y, por ende, un aumento en los ingresos anuales de la institución. La investigación concluye que el SEO es una inversión de alto rendimiento.
+                    </p>
+                    <div class="cita-box">
+                        <strong>Cita APA:</strong> Poturak, M., et al. (2022). Influencia de la optimización de motores de búsqueda (SEO) en el rendimiento empresarial. International Journal of Research in Business and Social Science.
+                    </div>
+                    <a href="https://doi.org/10.20525/ijrbs.v11i4.1865" class="link-btn" target="_blank">ACCEDER A LA FUENTE ORIGINAL →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <button class="accordion-header btn-peru">
+            <h2>3. Investigaciones de SEO en el Perú</h2>
+            <div class="icon">▼</div>
+        </button>
+        <div class="accordion-content">
+            <div class="inner-content">
+                <div class="article-card">
+                    <span class="badge" style="background: var(--peru);">Mercado Peruano</span>
+                    <p class="resumen">
+                        Esta investigación analiza el sector inmobiliario en Perú, revelando una correlación de 0.707 entre el posicionamiento orgánico y las decisiones de compra. Además, otro estudio innovador analiza a 121 MyPEs peruanas bajo el concepto de Orientación Empresarial Sostenible (SEO), demostrando que los líderes que adoptan esta mentalidad logran un desempeño organizacional superior. Ambos estudios confirman que el SEO es vital para la resiliencia y competitividad en el mercado nacional.
+                    </p>
+                    <div class="cita-box">
+                        <strong>Fuentes:</strong> Ramos-Cavero (2025) y Aguirre (2024).
+                    </div>
+                    <a href="https://doi.org/10.21511/im.21(1).2025.10" class="link-btn" target="_blank">VER ESTUDIO INMOBILIARIO →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <button class="accordion-header btn-selcom">
+            <h2>4. Caso de Éxito: Empresa SELCOM</h2>
+            <div class="icon">▼</div>
+        </button>
+        <div class="accordion-content">
+            <div class="inner-content">
+                <div class="article-card">
+                    <span class="badge" style="background: var(--selcom);">Transformación Digital</span>
+                    <p class="resumen">
+                        Este caso de estudio analiza cómo la empresa SELCOM enfrentó los desafíos económicos derivados de la pandemia de COVID-19. Ante el cierre de sus puntos de venta físicos, la compañía implementó un nuevo sistema web enfocado en el marketing digital y el posicionamiento SEO. La investigación destaca que la correcta aplicación de estas herramientas permitió que sus productos se posicionaran de forma organizada en los motores de búsqueda, logrando un incremento del 20% en las ventas durante los primeros dos meses. El éxito fue tal que SELCOM pudo mejorar su rentabilidad sin necesidad de reabrir su local principal, demostrando que un sistema web bien optimizado puede sostener e impulsar un negocio incluso en contextos de crisis global.
+                    </p>
+                    <div class="cita-box">
+                        <strong>Cita APA:</strong> Tume-Bruce, B. A. A., et al. (2022). Implementation of a Web System for the Improvement in Sales and in the Application of Digital Marketing in the Company Selcom. International Journal on Recent and Innovation Trends in Computing and Communication.
+                    </div>
+                    <a href="https://doi.org/10.17762/ijritcc.v10i5.5553" class="link-btn" target="_blank">ACCEDER A LA FUENTE ORIGINAL →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p><strong>Compendio Académico Interactivo - 2026</strong></p>
+</footer>
+
+<script>
+    const btns = document.querySelectorAll('.accordion-header');
+    btns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const item = btn.parentElement;
+            const content = btn.nextElementSibling;
+            
+            item.classList.toggle('active');
+            
+            if (item.classList.contains('active')) {
+                content.style.maxHeight = content.scrollHeight + "px";
+            } else {
+                content.style.maxHeight = null;
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
